@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surah Picker &mdash; Privacy Policy</title>
+<meta name="description" content="Privacy policy for Surah Picker, a free app that suggests surahs to recite in prayer. No accounts, no advertising, and nothing that identifies you leaves your phone.">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; }
+  img { max-width: 100%; }
+</style>
+<style>
+  /* Single reading column, numbered reference sections, rule-separated. */
+  :root {
+    --bg: #FBF8F1;
+    --panel: #F2EDE1;
+    --ink: #16202E;
+    --muted: #5E6B7E;
+    --gold: #8A6D22;
+    --rule: #DED6C4;
+    --flag-bg: #FBEFD6;
+    --flag-edge: #C9A85C;
+    --display: "Spectral", Georgia, "Times New Roman", serif;
+    --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0C1626;
+      --panel: #13233A;
+      --ink: #EDE6D7;
+      --muted: #94A3B8;
+      --gold: #D7B96A;
+      --rule: #22354F;
+      --flag-bg: #1E2C1A;
+      --flag-edge: #C9A85C;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0C1626;
+    --panel: #13233A;
+    --ink: #EDE6D7;
+    --muted: #94A3B8;
+    --gold: #D7B96A;
+    --rule: #22354F;
+    --flag-bg: #1E2C1A;
+    --flag-edge: #C9A85C;
+    color-scheme: dark;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--body);
+    font-size: 1rem;
+    line-height: 1.65;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 0 4rem;
+  }
+  .wrap { max-width: 44rem; margin: 0 auto; }
+
+  header { padding-block: 3rem 2rem; border-bottom: 2px solid var(--ink); }
+  .eyebrow {
+    font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--gold); font-weight: 600; margin: 0 0 0.75rem;
+  }
+  h1 {
+    font-family: var(--display); font-weight: 600; font-size: clamp(2rem, 6vw, 2.9rem);
+    line-height: 1.1; margin: 0 0 0.9rem; text-wrap: balance; letter-spacing: -0.015em;
+  }
+  .dates { color: var(--muted); font-size: 0.86rem; margin: 0; }
+
+  .summary {
+    background: var(--panel); border-left: 3px solid var(--gold);
+    padding: 1.4rem 1.5rem; margin-block: 2.25rem 0; border-radius: 0 6px 6px 0;
+  }
+  .summary p { margin: 0; font-size: 1.02rem; }
+  .summary p + p { margin-top: 0.8rem; }
+
+  section { margin-block: 2.75rem 0; }
+  h2 {
+    font-family: var(--display); font-weight: 600; font-size: 1.4rem;
+    margin: 0 0 0.9rem; line-height: 1.25; display: flex; gap: 0.7rem;
+    align-items: baseline; text-wrap: balance;
+  }
+  h2 .num {
+    font-family: var(--body); font-size: 0.78rem; font-weight: 600;
+    color: var(--gold); letter-spacing: 0.06em;
+    flex: none; padding-top: 0.15rem;
+  }
+  h3 {
+    font-family: var(--body); font-size: 0.95rem; font-weight: 600;
+    margin: 1.5rem 0 0.5rem; color: var(--ink);
+  }
+  p { margin: 0 0 0.95rem; }
+  p:last-child { margin-bottom: 0; }
+
+  ul { margin: 0 0 0.95rem; padding-left: 1.15rem; }
+  li { margin-bottom: 0.45rem; }
+  li::marker { color: var(--gold); }
+
+  .divider { border: 0; border-top: 1px solid var(--rule); margin-block: 2.75rem 0; }
+
+  .keeps { display: grid; gap: 0; margin: 1.1rem 0 0; }
+  .keeps div {
+    display: grid; grid-template-columns: 1fr; gap: 0.15rem;
+    padding: 0.85rem 0; border-top: 1px solid var(--rule);
+  }
+  .keeps div:last-child { border-bottom: 1px solid var(--rule); }
+  @media (min-width: 34rem) {
+    .keeps div { grid-template-columns: 13rem 1fr; gap: 1.25rem; align-items: start; }
+  }
+  .keeps dt, .keeps .k { font-weight: 600; font-size: 0.92rem; }
+  .keeps dd, .keeps .v { margin: 0; color: var(--muted); font-size: 0.92rem; }
+
+  .flag {
+    background: var(--flag-bg); border: 1px dashed var(--flag-edge);
+    padding: 1rem 1.15rem; border-radius: 6px; margin: 1.1rem 0 0;
+    font-size: 0.93rem;
+  }
+  .flag strong { color: var(--gold); }
+
+  code {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.88em; background: var(--panel); padding: 0.12em 0.4em; border-radius: 3px;
+  }
+  a { color: var(--gold); text-underline-offset: 0.18em; }
+  a:focus-visible, :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+  footer {
+    margin-block: 3.5rem 0; padding-top: 1.5rem; border-top: 2px solid var(--ink);
+    color: var(--muted); font-size: 0.86rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="eyebrow">Surah Picker</p>
+    <h1>Privacy policy</h1>
+    <p class="dates">Effective 27 December 2026 &middot; Last updated 27 December 2026</p>
+  </header>
+
+  <div class="summary">
+    <p>Surah Picker has no accounts and asks for nothing about you. The list of surahs you have memorized, and the record of what the app has suggested, are held on your own phone and are never sent anywhere.</p>
+    <p>The app does send a small, anonymous count of how often it is opened and used, so that it can be improved. That count carries no name, no email address, no location, no advertising identifier, and no record of which surahs you know.</p>
+  </div>
+
+  <section>
+    <h2><span class="num">01</span> Who this covers</h2>
+    <p>This policy covers the Surah Picker mobile application for Android and iOS. It does not cover any other app, and the app links to no other service.</p>
+    <p>The app is published and operated by the individual developer named in section&nbsp;9. It is free, carries no advertising, and sells nothing.</p>
+  </section>
+
+  <hr class="divider">
+
+  <section>
+    <h2><span class="num">02</span> What stays on your phone</h2>
+    <p>The following is stored in the app's own storage on your device. It is not transmitted, it is not backed up to any server operated by the developer, and the developer cannot read it:</p>
+    <div class="keeps">
+      <div><span class="k">Memorized surahs</span><span class="v">Which of the 114 surahs you have marked as memorized.</span></div>
+      <div><span class="k">Memorized passages</span><span class="v">Which of the well-known passages, such as Ayatul Kursi, you have marked.</span></div>
+      <div><span class="k">Suggestion history</span><span class="v">The recent suggestions the app has made, so that it can avoid repeating them.</span></div>
+    </div>
+    <p style="margin-top:1.1rem">Deleting the app removes all of it. Your device's own operating system may include this data in a device backup if you have one switched on; that backup belongs to you and your device maker, not to this app.</p>
+  </section>
+
+  <hr class="divider">
+
+  <section>
+    <h2><span class="num">03</span> What the app sends</h2>
+    <p>To understand whether the app is genuinely useful, it reports a small number of anonymous events. These are the only things that leave your phone.</p>
+
+    <h3>What is sent</h3>
+    <ul>
+      <li>A randomly generated installation identifier. It is created by the app itself, is not your device's identifier, is not linked to any account, and is replaced by a new one if you reinstall the app.</li>
+      <li>That the app was opened, and that it was opened on a given day.</li>
+      <li>That a suggestion was made, which prayer it was for, and whether it was drawn from your memorized surahs, from a chosen juz, or from the whole Qur'an.</li>
+      <li>That you added or removed something from your memorized list, together with an approximate size of that list expressed as a range such as <code>16-30</code>.</li>
+      <li>The app's version number, and how many days have passed since you installed it.</li>
+    </ul>
+
+    <h3>What is never sent</h3>
+    <ul>
+      <li>Your name, email address, phone number, contacts or calendar.</li>
+      <li>Your location, in any form, precise or approximate.</li>
+      <li>Any advertising identifier, and any identifier that follows you between apps or websites.</li>
+      <li>Which specific surahs or passages you have memorized. Only the approximate size of the list is reported, never its contents.</li>
+      <li>Anything you type, and anything that could identify you personally.</li>
+    </ul>
+
+    <p>The app does not track you across other apps or websites, and nothing it sends is used for advertising.</p>
+  </section>
+
+  <hr class="divider">
+
+  <section>
+    <h2><span class="num">04</span> Who processes that information</h2>
+    <p>The anonymous events described in section&nbsp;3 are sent to the analytics provider named in section&nbsp;9, which stores them on the developer's behalf. They are not sold, rented, or shared with anyone else, and they are not combined with information from any other source.</p>
+    <p>Events may be transferred to and stored on servers outside your country. Because they contain no information that identifies you, they cannot be connected to you by the provider or by anyone else.</p>
+  </section>
+
+  <hr class="divider">
+
+  <section>
+    <h2><span class="num">05</span> How long it is kept</h2>
+    <p>What is stored on your phone stays until you delete it in the app or uninstall the app.</p>
+    <p>The anonymous events are retained for as long as they remain useful for understanding how the app is used, and are deleted thereafter. Because they contain nothing that identifies a person, they cannot be traced back to any individual at any point.</p>
+  </section>
+
+  <hr class="divider">
+
+  <section>
+    <h2><span class="num">06</span> Your choices</h2>
+    <p>You can clear your memorized list and your suggestion history from within the app at any time.</p>
+    <p>Uninstalling the app stops all reporting and removes everything held on your device. Reinstalling creates a new random installation identifier with no connection to the previous one.</p>
+    <p>Because the app holds no information that identifies you, there is no account to close and no personal record to request, correct or erase. If you believe otherwise in your particular case, write to the address in section&nbsp;9 and it will be addressed.</p>
+  </section>
+
+  <hr class="divider">
+
+  <section>
+    <h2><span class="num">07</span> Children</h2>
+    <p>Surah Picker is suitable for all ages and contains no advertising, no purchases, no messaging, and no user-generated content. It does not knowingly collect personal information from anyone, children included, because it collects no personal information at all.</p>
+  </section>
+
+  <hr class="divider">
+
+  <section>
+    <h2><span class="num">08</span> Changes to this policy</h2>
+    <p>If the app ever begins to collect something it does not collect today, this policy will be updated before that change is released, and the date at the top of this page will change with it. Continued use of the app after an update means the updated policy applies.</p>
+  </section>
+
+  <hr class="divider">
+
+  <section>
+    <h2><span class="num">09</span> Contact</h2>
+    <p>Questions about this policy, or about anything described in it, can be sent to the developer.</p>
+    <div class="keeps">
+      <div><span class="k">Developer</span><span class="v">Ismail Bukar</span></div>
+      <div><span class="k">Email</span><span class="v"><code>bukarsmail@gmail.com</code></span></div>
+      <div><span class="k">Analytics provider</span><span class="v">PostHog, which stores the anonymous events described in section&nbsp;3 on the developer's behalf and does nothing else with them.</span></div>
+    </div>
+    <p style="margin-top:1.1rem">Enquiries are read and answered by the developer personally. There is no company behind this app and no support desk.</p>
+  </section>
+
+  <footer>
+    Surah Picker &middot; A free app for choosing what to recite in prayer. No accounts, no advertising, nothing sold.
+  </footer>
+
+</div>
+</body>
+</html>
